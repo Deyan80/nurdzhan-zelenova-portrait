@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Nurdzhan Zelenova: Mind, Grace, Dignity</title>
+<meta name="description" content="Луксозен дигитален портрет за Нурджан Зеленова – историк, модерна жена със стил, характер и светско присъствие." />
+
+<!--
+  GITHUB PAGES SHARE SETUP
+  След публикуване смени:
+  - <username>
+  - <repo>
+-->
+<meta property="og:title" content="Nurdzhan Zelenova: Mind, Grace, Dignity" />
+<meta property="og:description" content="Луксозен дигитален portrait page за Нурджан Зеленова." />
+<meta property="og:type" content="article" />
+<meta property="og:locale" content="bg_BG" />
+<meta property="og:url" content="https://<username>.github.io/<repo>/" />
+<meta property="og:image" content="https://<username>.github.io/<repo>/nurdzhan-share.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Nurdzhan Zelenova – featured portrait" />
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Nurdzhan Zelenova: Mind, Grace, Dignity" />
+<meta name="twitter:description" content="Луксозен дигитален portrait page за Нурджан Зеленова." />
+<meta name="twitter:image" content="https://<username>.github.io/<repo>/nurdzhan-share.jpg" />
+
+<style>
+  :root{
+    --bg:#06070b;
+    --bg2:#101321;
+    --paper:rgba(255,255,255,.06);
+    --paper-2:rgba(255,255,255,.12);
+    --line:rgba(255,255,255,.14);
+    --text:#f4f1ea;
+    --muted:rgba(244,241,234,.74);
+    --gold:#d6b36a;
+    --gold-soft:rgba(214,179,106,.22);
+    --rose:#c68ab3;
+    --shadow:0 24px 56px rgba(0,0,0,.45);
+  }
+
+  [data-theme="light"]{
+    --bg:#f7f2eb;
+    --bg2:#fffdf9;
+    --paper:rgba(26,18,10,.05);
+    --paper-2:rgba(26,18,10,.09);
+    --line:rgba(26,18,10,.12);
+    --text:#18130e;
+    --muted:rgba(24,19,14,.70);
+    --gold:#a97b27;
+    --gold-soft:rgba(169,123,39,.16);
+    --rose:#a15a86;
+    --shadow:0 18px 44px rgba(20,16,12,.14);
+  }
+
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family: ui-serif, Georgia, "Times New Roman", serif;
+    color:var(--text);
+    line-height:1.8;
+    background:
+      radial-gradient(900px 500px at 12% 8%, rgba(214,179,106,.16), transparent 55%),
+      radial-gradient(900px 600px at 88% 15%, rgba(198,138,179,.12), transparent 55%),
+      linear-gradient(180deg, var(--bg), var(--bg2));
+  }
+
+  .wrap{max-width:1100px;margin:0 auto;padding:26px 16px 68px}
+
+  .topbar{
+    display:flex;
+    align-items:flex-start;
+    justify-content:space-between;
+    gap:18px;
+    margin-bottom:18px;
+    flex-wrap:wrap;
+  }
+
+  .kicker{
+    margin:0 0 10px;
+    font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+    letter-spacing:.22em;
+    text-transform:uppercase;
+    font-size:11px;
+    color:var(--muted);
+  }
+
+  h1{
+    margin:0;
+    font-size:clamp(30px,4.6vw,56px);
+    line-height:1.04;
+    letter-spacing:.02em;
+    max-width:12ch;
+  }
+
+  .deck{
+    margin:14px 0 0;
+    max-width:68ch;
+    font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+    font-size:16px;
+    color:var(--muted);
+  }
+
+  .actions{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    justify-content:flex-end;
+  }
+
+  .pill, .lang-select{
+    border:1px solid var(--line);
+    background:linear-gradient(180deg, var(--paper-2), var(--paper));
+    color:var(--text);
+    box-shadow:var(--shadow);
+    border-radius:999px;
+    min-height:42px;
+    padding:10px 14px;
+    font-size:13.5px;
+    font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+  }
+
+  .pill{
+    cursor:pointer;
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    transition:transform .08s ease, border-color .2s ease, background .2s ease;
+  }
+  .pill:hover{transform:translateY(-1px);border-color:var(--gold)}
+  .pill:active{transform:translateY(0)}
+
+  .lang-select{cursor:pointer;appearance:none}
+
+  .dot{
+    width:8px;height:8px;border-radius:50%;display:inline-block;background:var(--gold);
+    box-shadow:0 0 0 4px var(--gold-soft);
+  }
+  .dot.rose{
+    background:var(--rose);
+    box-shadow:0 0 0 4px rgba(198,138,179,.18);
+  }
+
+  .card{
+    border:1px solid var(--line);
+    background:linear-gradient(180deg, var(--paper-2), var(--paper));
+    border-radius:22px;
+    box-shadow:var(--shadow);
+    overflow:hidden;
+    backdrop-filter: blur(10px);
+  }
+
+  .hero-grid{
+    display:grid;
+    grid-template-columns:1.1fr .9fr;
+    gap:0;
+  }
+
+  .hero-visual{position:relative;min-height:100%}
+  .hero-visual img{display:block;width:100%;height:100%;object-fit:cover;min-height:620px}
+
+  .hero-badge{
+    position:absolute;
+    left:22px;
+    bottom:22px;
+    padding:10px 14px;
+    border-radius:999px;
+    border:1px solid rgba(255,255,255,.18);
+    background:rgba(10,10,14,.34);
+    color:#fff;
+    backdrop-filter:blur(10px);
+    font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+    font-size:12px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+  }
+
+  .hero-copy{padding:28px 28px 30px}
+
+  .lead{
+    font-size:20px;
+    margin:0 0 18px;
+  }
+
+  .meta{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:12px;
+    margin:22px 0 12px;
+  }
+
+  .meta-box{
+    border:1px solid var(--line);
+    border-radius:18px;
+    padding:14px;
+    background:rgba(255,255,255,.03);
+  }
+
+  .meta-label{
+    display:block;
+    font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+    font-size:11px;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:var(--muted);
+    margin-bottom:6px;
+  }
+
+  .meta-value{font-size:17px}
+
+  article{padding:8px 28px 30px}
+
+  h2{
+    margin:26px 0 10px;
+    font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+    font-size:16px;
+    letter-spacing:.04em;
+    text-transform:uppercase;
+  }
+
+  p{margin:14px 0;font-size:18px}
+
+  .quote{
+    margin:22px 0;
+    padding:18px 18px 18px 20px;
+    border-left:3px solid var(--gold);
+    border-radius:14px;
+    background:rgba(255,255,255,.04);
+    font-size:20px;
+    font-style:italic;
+  }
+
+  figure{margin:20px 0}
+  .figure-card{
+    border:1px solid var(--line);
+    border-radius:18px;
+    overflow:hidden;
+    background:rgba(255,255,255,.03);
+  }
+  .figure-card img{width:100%;display:block;height:auto}
+  figcaption{
+    padding:10px 12px;
+    border-top:1px solid var(--line);
+    color:var(--muted);
+    font-size:12.5px;
+    font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+  }
+
+  .gallery-2{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:14px;
+    margin:20px 0;
+  }
+
+  .footer-note{
+    margin-top:28px;
+    padding-top:18px;
+    border-top:1px solid var(--line);
+    color:var(--muted);
+    font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+    font-size:13px;
+  }
+
+  audio{display:none}
+
+  @media (max-width:860px){
+    .hero-grid{grid-template-columns:1fr}
+    .hero-visual img{min-height:460px}
+  }
+
+  @media (max-width:680px){
+    .meta,.gallery-2{grid-template-columns:1fr}
+    .hero-copy, article{padding-left:18px;padding-right:18px}
+    h1{max-width:none}
+  }
+</style>
+</head>
+<body data-theme="dark">
+  <div class="wrap">
+    <div class="topbar">
+      <div>
+        <p class="kicker" data-i18n="kicker">High-Life / Digital Portrait</p>
+        <h1 data-i18n="title">Nurdzhan Zelenova: Mind, Grace, Dignity</h1>
+        <p class="deck" data-i18n="deck">Луксозен дигитален портрет за жена, която съчетава интелект, морална позиция, естествена красота и силно светско присъствие.</p>
+      </div>
+
+      <div class="actions">
+        <button class="pill" id="themeBtn" type="button" title="Светла/тъмна тема">
+          <span class="dot" aria-hidden="true"></span>
+          <span data-i18n="theme">Тема</span>
+        </button>
+        <button class="pill" id="musicBtn" type="button" title="Пусни/спри музика">
+          <span class="dot rose" aria-hidden="true"></span>
+          <span id="musicLabel">Музика: OFF</span>
+        </button>
+        <select class="lang-select" id="langSelect" aria-label="Language selector">
+          <option value="bg">Български</option>
+          <option value="en">English</option>
+        </select>
+      </div>
+    </div>
+
+    <section class="card">
+      <div class="hero-grid">
+        <div class="hero-visual">
+          <img src="nurdzhan-01.jpg" alt="Nurdzhan Zelenova – portrait" />
+          <div class="hero-badge" data-i18n="badge">Beauty. Mind. Character.</div>
+        </div>
+
+        <div class="hero-copy">
+          <p class="lead" data-i18n="lead">Има жени, които привличат погледа. И има жени, които задържат вниманието с нещо много по-рядко — съдържание. Нурджан Зеленова е от вторите.</p>
+
+          <div class="meta">
+            <div class="meta-box">
+              <span class="meta-label" data-i18n="metaBornLabel">Age</span>
+              <span class="meta-value" data-i18n="metaBornValue">30 · Asenovgrad</span>
+            </div>
+            <div class="meta-box">
+              <span class="meta-label" data-i18n="metaKnownLabel">Profile</span>
+              <span class="meta-value" data-i18n="metaKnownValue">Historian · Museum professional · TV presence</span>
+            </div>
+            <div class="meta-box">
+              <span class="meta-label" data-i18n="metaTitlesLabel">Highlights</span>
+              <span class="meta-value" data-i18n="metaTitlesValue">Beauty titles · The Bachelor · Academic ambition</span>
+            </div>
+            <div class="meta-box">
+              <span class="meta-label" data-i18n="metaRoleLabel">Identity</span>
+              <span class="meta-value" data-i18n="metaRoleValue">A moral voice with confidence and elegance</span>
+            </div>
+          </div>
+
+          <p data-i18n="intro1">В образа ѝ се срещат няколко линии, които рядко стоят толкова естествено заедно — историческа култура, женствена дисциплина, конкурсна видимост, телевизионно присъствие и ясно съзнание за лична стойност. Това не е просто красота. Това е красота с биография.</p>
+          <p data-i18n="intro2">Тя е от онези модерни жени, при които блясъкът не прикрива характера, а го осветява. И точно затова стои различно — по-интелигентно, по-ярко и по-запомнящо се.</p>
+        </div>
+      </div>
+
+      <article>
+        <figure class="figure-card">
+          <img src="nurdzhan-02.jpg" alt="Nurdzhan Zelenova – editorial portrait" loading="lazy" />
+          <figcaption data-i18n="caption1">Красота, която не разчита само на визия, а и на присъствие.</figcaption>
+        </figure>
+
+        <h2 data-i18n="section1Title">Когато съдбата връща към сцената</h2>
+        <p data-i18n="section1P1">Още на 17 Нурджан е изправена пред избор, който за много момичета звучи като мечта — покана към модата, нов живот в София, обучение за манекенка. Вместо това идва другата посока: знанието, учението, науката и онова по-тихо, но по-дълбоко изграждане на личността.</p>
+        <p data-i18n="section1P2">Днес историята се завръща с елегантна ирония. Модата я намира не в началото, а в зрялата ѝ възраст — когато една жена вече знае коя е, какво защитава и как да стои в светлината, без да се изгуби в нея.</p>
+
+        <div class="quote" data-i18n="quote">Най-силният блясък е онзи, който идва не от короната, а от характера.</div>
+
+        <h2 data-i18n="section2Title">Интелектът като най-добър стилов аксесоар</h2>
+        <p data-i18n="section2P1">Нурджан е историк и работи в Исторически музей. Паралелно с това продължава образованието си в магистърска програма по история и цивилизация, а зад външната ѝ елегантност стои едно рядко качество за днешния публичен свят — академична тежест.</p>
+        <p data-i18n="section2P2">Точно тя прави впечатлението ѝ различно. При Нурджан интелектът не влиза в конфликт с красотата. Напротив — дава ѝ контекст, класа и дълбочина. Това е женски образ, който не просто се снима добре, а се чете добре.</p>
+
+        <div class="gallery-2" aria-label="Gallery">
+          <figure class="figure-card">
+            <img src="nurdzhan-03.jpg" alt="Nurdzhan Zelenova – glamorous portrait" loading="lazy" />
+            <figcaption data-i18n="caption2">Светско излъчване с ясно усещане за лична мярка.</figcaption>
+          </figure>
+          <figure class="figure-card">
+            <img src="nurdzhan-04.jpg" alt="Nurdzhan Zelenova – elegant portrait" loading="lazy" />
+            <figcaption data-i18n="caption3">Женственост, в която финесът и самочувствието не спорят.</figcaption>
+          </figure>
+        </div>
+
+        <h2 data-i18n="section3Title">Красота, която не се отказва от морал</h2>
+        <p data-i18n="section3P1">През последната година Нурджан влиза в различни конкурси за красота и печели титли, но избира да не остане в среда, която не съответства на ценностите ѝ. Това решение е показателно. То говори за жена, която знае, че образът струва само толкова, колкото струва вътрешната му опора.</p>
+        <p data-i18n="section3P2">И именно затова телевизионният ѝ образ работи силно. В риалити среда тя се откроява като моралистката със самочувствие — жена, която не омекотява позицията си, за да бъде по-удобна, и не жертва достойнството си в името на шумната популярност.</p>
+
+        <h2 data-i18n="section4Title">Социална чувствителност зад светския блясък</h2>
+        <p data-i18n="section4P1">В света на показността често липсва съдържание. При Нурджан е обратното. Тя е член на БЧК, обича благотворителността, работата с деца и идеята да бъде добър пример. Тази човешка линия дава на портрета ѝ мекота и достоверност.</p>
+        <p data-i18n="section4P2">Така публичният ѝ образ не стои кухо лъскав. Той има вътрешен център — уважение към смисъла, към доброто и към онази форма на женска сила, която не вика, а въздейства.</p>
+
+        <div class="gallery-2" aria-label="Gallery 2">
+          <figure class="figure-card">
+            <img src="nurdzhan-05.jpg" alt="Nurdzhan Zelenova – poised portrait" loading="lazy" />
+            <figcaption data-i18n="caption4">Излъчване, което съчетава мекота, култура и амбиция.</figcaption>
+          </figure>
+          <figure class="figure-card">
+            <img src="nurdzhan-06.jpg" alt="Nurdzhan Zelenova – signature portrait" loading="lazy" />
+            <figcaption data-i18n="caption5">Не просто лице за кадър, а характер за запомняне.</figcaption>
+          </figure>
+        </div>
+
+        <h2 data-i18n="section5Title">Най-голямата корона</h2>
+        <p data-i18n="section5P1">Нурджан Зеленова принадлежи към новия тип публични жени — красиви, образовани, видими и вътрешно подредени. При нея блясъкът не е самоцел, а естествено продължение на една изградена личност.</p>
+        <p data-i18n="section5P2">И ако конкурсите, телевизията и светските формати са външната рамка, то същината остава друга: чест, достойнство, интелект и характер. Точно там е и най-истинската ѝ корона.</p>
+
+        <p class="footer-note" data-i18n="footer">Проектът е подготвен като самостоятелна HTML страница за GitHub Pages, с поддръжка на музика, смяна на тема и езиков превключвател.</p>
+      </article>
+    </section>
+  </div>
+
+  <audio id="bgMusic" preload="auto" loop>
+    <source src="song.mp3" type="audio/mpeg">
+  </audio>
+
+<script>
+  const body = document.body;
+  const themeBtn = document.getElementById('themeBtn');
+  const musicBtn = document.getElementById('musicBtn');
+  const musicLabel = document.getElementById('musicLabel');
+  const music = document.getElementById('bgMusic');
+  const langSelect = document.getElementById('langSelect');
+
+  const storedTheme = localStorage.getItem('nurdzhan-theme');
+  if (storedTheme === 'light' || storedTheme === 'dark') {
+    body.setAttribute('data-theme', storedTheme);
+  }
+
+  themeBtn.addEventListener('click', () => {
+    const next = body.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+    body.setAttribute('data-theme', next);
+    localStorage.setItem('nurdzhan-theme', next);
+  });
+
+  let musicReady = true;
+  music.addEventListener('error', () => { musicReady = false; });
+
+  function updateMusicLabel(isPlaying){
+    const lang = langSelect.value;
+    const labels = {
+      bg: isPlaying ? 'Музика: ON' : 'Музика: OFF',
+      en: isPlaying ? 'Music: ON' : 'Music: OFF'
+    };
+    musicLabel.textContent = labels[lang] || labels.bg;
+  }
+
+  musicBtn.addEventListener('click', async () => {
+    if (!musicReady) {
+      alert(langSelect.value === 'bg'
+        ? 'Не намирам song.mp3. Добави файла в същата папка като HTML файла.'
+        : 'song.mp3 was not found in the same folder as the HTML file.');
+      return;
+    }
+    try{
+      if (music.paused) {
+        await music.play();
+        updateMusicLabel(true);
+      } else {
+        music.pause();
+        updateMusicLabel(false);
+      }
+    } catch(err){
+      alert(langSelect.value === 'bg'
+        ? 'Браузърът блокира автоматичния звук. Натисни бутона отново.'
+        : 'The browser blocked audio playback. Press the button again.');
+    }
+  });
+
+  const translations = {
+    bg: {
+      kicker:'High-Life / Digital Portrait',
+      title:'Nurdzhan Zelenova: Mind, Grace, Dignity',
+      deck:'Луксозен дигитален портрет за жена, която съчетава интелект, морална позиция, естествена красота и силно светско присъствие.',
+      theme:'Тема',
+      badge:'Beauty. Mind. Character.',
+      lead:'Има жени, които привличат погледа. И има жени, които задържат вниманието с нещо много по-рядко — съдържание. Нурджан Зеленова е от вторите.',
+      metaBornLabel:'Възраст / град',
+      metaBornValue:'30 · Асеновград',
+      metaKnownLabel:'Профил',
+      metaKnownValue:'Историк · Музеен професионалист · TV присъствие',
+      metaTitlesLabel:'Акценти',
+      metaTitlesValue:'Титли за красота · Ергенът · Академична амбиция',
+      metaRoleLabel:'Идентичност',
+      metaRoleValue:'Морален глас със самочувствие и елегантност',
+      intro1:'В образа ѝ се срещат няколко линии, които рядко стоят толкова естествено заедно — историческа култура, женствена дисциплина, конкурсна видимост, телевизионно присъствие и ясно съзнание за лична стойност. Това не е просто красота. Това е красота с биография.',
+      intro2:'Тя е от онези модерни жени, при които блясъкът не прикрива характера, а го осветява. И точно затова стои различно — по-интелигентно, по-ярко и по-запомнящо се.',
+      caption1:'Красота, която не разчита само на визия, а и на присъствие.',
+      section1Title:'Когато съдбата връща към сцената',
+      section1P1:'Още на 17 Нурджан е изправена пред избор, който за много момичета звучи като мечта — покана към модата, нов живот в София, обучение за манекенка. Вместо това идва другата посока: знанието, учението, науката и онова по-тихо, но по-дълбоко изграждане на личността.',
+      section1P2:'Днес историята се завръща с елегантна ирония. Модата я намира не в началото, а в зрялата ѝ възраст — когато една жена вече знае коя е, какво защитава и как да стои в светлината, без да се изгуби в нея.',
+      quote:'Най-силният блясък е онзи, който идва не от короната, а от характера.',
+      section2Title:'Интелектът като най-добър стилов аксесоар',
+      section2P1:'Нурджан е историк и работи в Исторически музей. Паралелно с това продължава образованието си в магистърска програма по история и цивилизация, а зад външната ѝ елегантност стои едно рядко качество за днешния публичен свят — академична тежест.',
+      section2P2:'Точно тя прави впечатлението ѝ различно. При Нурджан интелектът не влиза в конфликт с красотата. Напротив — дава ѝ контекст, класа и дълбочина. Това е женски образ, който не просто се снима добре, а се чете добре.',
+      caption2:'Светско излъчване с ясно усещане за лична мярка.',
+      caption3:'Женственост, в която финесът и самочувствието не спорят.',
+      section3Title:'Красота, която не се отказва от морал',
+      section3P1:'През последната година Нурджан влиза в различни конкурси за красота и печели титли, но избира да не остане в среда, която не съответства на ценностите ѝ. Това решение е показателно. То говори за жена, която знае, че образът струва само толкова, колкото струва вътрешната му опора.',
+      section3P2:'И именно затова телевизионният ѝ образ работи силно. В риалити среда тя се откроява като моралистката със самочувствие — жена, която не омекотява позицията си, за да бъде по-удобна, и не жертва достойнството си в името на шумната популярност.',
+      section4Title:'Социална чувствителност зад светския блясък',
+      section4P1:'В света на показността често липсва съдържание. При Нурджан е обратното. Тя е член на БЧК, обича благотворителността, работата с деца и идеята да бъде добър пример. Тази човешка линия дава на портрета ѝ мекота и достоверност.',
+      section4P2:'Така публичният ѝ образ не стои кухо лъскав. Той има вътрешен център — уважение към смисъла, към доброто и към онази форма на женска сила, която не вика, а въздейства.',
+      caption4:'Излъчване, което съчетава мекота, култура и амбиция.',
+      caption5:'Не просто лице за кадър, а характер за запомняне.',
+      section5Title:'Най-голямата корона',
+      section5P1:'Нурджан Зеленова принадлежи към новия тип публични жени — красиви, образовани, видими и вътрешно подредени. При нея блясъкът не е самоцел, а естествено продължение на една изградена личност.',
+      section5P2:'И ако конкурсите, телевизията и светските формати са външната рамка, то същината остава друга: чест, достойнство, интелект и характер. Точно там е и най-истинската ѝ корона.',
+      footer:'Проектът е подготвен като самостоятелна HTML страница за GitHub Pages, с поддръжка на музика, смяна на тема и езиков превключвател.'
+    },
+    en: {
+      kicker:'High-Life / Digital Portrait',
+      title:'Nurdzhan Zelenova: Mind, Grace, Dignity',
+      deck:'A luxurious digital portrait of a woman who combines intellect, moral clarity, natural beauty, and strong social presence.',
+      theme:'Theme',
+      badge:'Beauty. Mind. Character.',
+      lead:'Some women attract the eye. Others hold attention with something far rarer — substance. Nurdzhan Zelenova belongs to the latter.',
+      metaBornLabel:'Age / city',
+      metaBornValue:'30 · Asenovgrad',
+      metaKnownLabel:'Profile',
+      metaKnownValue:'Historian · Museum professional · TV presence',
+      metaTitlesLabel:'Highlights',
+      metaTitlesValue:'Beauty titles · The Bachelor · Academic ambition',
+      metaRoleLabel:'Identity',
+      metaRoleValue:'A moral voice with confidence and elegance',
+      intro1:'Several lines meet naturally in her image — historical culture, feminine discipline, pageant visibility, televised presence, and a clear sense of personal value. This is not merely beauty. It is beauty with biography.',
+      intro2:'She belongs to that category of modern women in whom glamour does not conceal character, but illuminates it. That is precisely why she stands out — more intelligent, more radiant, and more memorable.',
+      caption1:'A beauty that relies not only on appearance, but on presence.',
+      section1Title:'When destiny returns to the stage',
+      section1P1:'At 17, Nurdzhan faced the kind of choice many girls would call a dream — an invitation into fashion, life in Sofia, and model training. Instead, life moved her toward knowledge, study, and the quieter, deeper construction of self.',
+      section1P2:'Today the story returns with elegant irony. Fashion finds her not at the beginning, but at maturity — when a woman already knows who she is, what she stands for, and how to stand in the light without losing herself in it.',
+      quote:'The strongest radiance is the one that comes not from the crown, but from character.',
+      section2Title:'Intellect as the finest style accessory',
+      section2P1:'Nurdzhan is a historian and works in a history museum. At the same time, she continues her academic path in a master’s program in history and civilization. Behind her visible elegance stands a rare public quality — intellectual gravity.',
+      section2P2:'That is what makes her image distinct. In her case, intellect does not conflict with beauty. It gives it context, class, and depth. This is a feminine presence that is not only photogenic, but readable.',
+      caption2:'Social elegance with a clear sense of proportion.',
+      caption3:'Femininity in which refinement and confidence do not compete.',
+      section3Title:'Beauty that does not abandon morality',
+      section3P1:'Over the past year, Nurdzhan entered beauty contests and won titles, yet chose not to remain in an environment that did not reflect her values. That decision matters. It speaks of a woman who knows that image is only as valuable as the inner ground beneath it.',
+      section3P2:'That is also why her television image works. In a reality-format environment, she stands out as the moralist with confidence — a woman who does not soften her convictions to become more convenient, and does not sacrifice dignity for noisy popularity.',
+      section4Title:'Social sensitivity behind social glamour',
+      section4P1:'In worlds of display, substance is often missing. With Nurdzhan, the opposite is true. She is engaged with charity, values work with children, and believes in being a positive example. That humane line gives her portrait softness and credibility.',
+      section4P2:'Her public image therefore never feels hollow or merely glossy. It has an inner center — respect for meaning, for goodness, and for that form of feminine strength which does not shout, but resonates.',
+      caption4:'A presence that combines softness, culture, and ambition.',
+      caption5:'Not merely a face for the frame, but a character to remember.',
+      section5Title:'The greatest crown',
+      section5P1:'Nurdzhan Zelenova belongs to the new type of public woman — beautiful, educated, visible, and internally composed. In her case, radiance is not an end in itself, but the natural extension of a formed personality.',
+      section5P2:'And if pageants, television, and social formats are the external frame, the essence remains elsewhere: honor, dignity, intellect, and character. That is where her truest crown resides.',
+      footer:'This project is prepared as a standalone HTML page for GitHub Pages, with music support, theme switching, and a language selector.'
+    }
+  };
+
+  function applyLanguage(lang){
+    const dict = translations[lang] || translations.bg;
+    document.documentElement.lang = lang;
+    document.querySelectorAll('[data-i18n]').forEach(node => {
+      const key = node.getAttribute('data-i18n');
+      if (dict[key]) node.textContent = dict[key];
+    });
+    localStorage.setItem('nurdzhan-lang', lang);
+    updateMusicLabel(!music.paused);
+  }
+
+  const storedLang = localStorage.getItem('nurdzhan-lang') || 'bg';
+  langSelect.value = storedLang;
+  applyLanguage(storedLang);
+
+  langSelect.addEventListener('change', (e) => {
+    applyLanguage(e.target.value);
+  });
+</script>
+</body>
+</html>
